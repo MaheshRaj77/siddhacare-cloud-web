@@ -1,5 +1,5 @@
-import type { AuthMeResponse, AuthPermissionsResponse } from "@siddhacare/api-contracts";
-import { ApiClientError, type ApiErrorResponse } from "@siddhacare/errors";
+import type { AuthMeResponse, AuthPermissionsResponse } from "@maheshraj77/api-contracts";
+import { ApiClientError, type ApiErrorResponse } from "@maheshraj77/errors";
 import { parseWebEnv } from "../env";
 
 async function requestJson<T>(

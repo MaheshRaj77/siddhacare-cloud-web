@@ -21,11 +21,11 @@
     "clean": "rm -rf .next dist *.tsbuildinfo"
   },
   "dependencies": {
-    "@siddhacare/api-contracts": "0.1.0",
-    "@siddhacare/common": "0.1.0",
-    "@siddhacare/errors": "0.1.0",
-    "@siddhacare/types": "0.1.0",
-    "@siddhacare/validation": "0.1.0",
+    "@maheshraj77/api-contracts": "0.1.0",
+    "@maheshraj77/common": "0.1.0",
+    "@maheshraj77/errors": "0.1.0",
+    "@maheshraj77/types": "0.1.0",
+    "@maheshraj77/validation": "0.1.0",
     "@supabase/ssr": "0.12.7",
     "@supabase/supabase-js": "2.120.1",
     "class-variance-authority": "0.7.1",

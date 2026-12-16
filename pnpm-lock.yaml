@@ -8,19 +8,19 @@ importers:
 
   .:
     dependencies:
-      '@siddhacare/api-contracts':
+      '@maheshraj77/api-contracts':
         specifier: 0.1.0
         version: 0.1.0
-      '@siddhacare/common':
+      '@maheshraj77/common':
         specifier: 0.1.0
         version: 0.1.0
-      '@siddhacare/errors':
+      '@maheshraj77/errors':
         specifier: 0.1.0
         version: 0.1.0
-      '@siddhacare/types':
+      '@maheshraj77/types':
         specifier: 0.1.0
         version: 0.1.0
-      '@siddhacare/validation':
+      '@maheshraj77/validation':
         specifier: 0.1.0
         version: 0.1.0
       '@supabase/ssr':
@@ -339,6 +339,21 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
+  '@maheshraj77/api-contracts@0.1.0':
+    resolution: {integrity: sha512-tfNXmFO7clrJdbsRGG/LptjwDIAz8TYQEqPwoBlxswLEitC0gG9x8/BbYal66u7TU7fdCJKa8dQcJsKxYLBBKg==}
+
+  '@maheshraj77/common@0.1.0':
+    resolution: {integrity: sha512-4FdSUBRhSk19fM6Bvmjc+NLnlHXbeeV+ikolDBiqw4VzyDmlgSQfdYfn9FMYhfK3tef6aZ9jPXAKjpx5HU/Dbg==}
+
+  '@maheshraj77/errors@0.1.0':
+    resolution: {integrity: sha512-YKidPAjxhxyPXX/up1fByBfaCQHmj8/4qsxXUXzXZrO60luhANyDeq0aydoTycz9uXhtAiG09P9QoZt8caKTJw==}
+
+  '@maheshraj77/types@0.1.0':
+    resolution: {integrity: sha512-ZtHMfd6pzGOjguwVglBJ0Ueacx7f7ksWgt8fLZuVQsAc7l3jn37qdid7w/CpAdZ88KlycsyrUarG1t0iBh1stw==}
+
+  '@maheshraj77/validation@0.1.0':
+    resolution: {integrity: sha512-qFwAdFU99UZnQxKVU5jgGSsc0izCcetZ8BtuTXBOcbLKBxgKYz7PY5Rg/Y26eRoIzWUpqoATRaNmB9+ShI1eEg==}
+
   '@next/env@16.5.2':
     resolution: {integrity: sha512-Di6JBuWuRgtuQhgECewctcqCKEu3YaPm1zXvLP62ngUPmBYRWYk9zju430k9GHcNmy9PMiWxDfUVvw33ciH42A==}
 
@@ -557,21 +572,6 @@ packages:
 
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
-
-  '@siddhacare/api-contracts@0.1.0':
-    resolution: {integrity: sha512-k8yJlzRgxwlqEVFDvsI5nl82l8Gbq6gsgrhsFm3qMq7ibd9opP0+6rFeOdoxGgz1akYsgbchLxD7M0DgorO1rg==}
-
-  '@siddhacare/common@0.1.0':
-    resolution: {integrity: sha512-f4XkvDclcT369eRXqDN0+cA5lT4R05XhSdTZY+xZXwAGlP7O29zxI4TKcfEGSTey1swp1aOubM40Ce3p6oS5Aw==}
-
-  '@siddhacare/errors@0.1.0':
-    resolution: {integrity: sha512-rcznaBAUy8I9Ae6HPpMhire6s7J4gcW/iXx9cy37At4uLmVgtdkrzJ7lX1c7tTeUw/fG5XoSiCZfjGcyh8T4cg==}
-
-  '@siddhacare/types@0.1.0':
-    resolution: {integrity: sha512-8Zap85r1L28spaqjFZmU/MTjpK6fy+bG+uou5NhEnSYweU5cC0Y7l8U6i9Dmok1HEVGdMl0evDNj8m+aFzmSXw==}
-
-  '@siddhacare/validation@0.1.0':
-    resolution: {integrity: sha512-a1+NUQP0/O4YsBvwHyspGxpsCtAGKPUQgRSMGi1stfUYNfozdOFgUo6nb53YuWAQ5iijGf17AFasXiVHoo/nrg==}
 
   '@supabase/auth-js@2.120.1':
     resolution: {integrity: sha512-2JxJ/DYBORUZIJEaYjjsMqQ9Z8lwD0sok/r9ytrbr6LQ4P2KwQ7mwFYaBrFzX5hdxNu3Lj6ifBNg3ZhfIej/oQ==}
@@ -1654,6 +1654,22 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
+  '@maheshraj77/api-contracts@0.1.0':
+    dependencies:
+      '@maheshraj77/types': 0.1.0
+      '@maheshraj77/validation': 0.1.0
+      zod: 4.6.7
+
+  '@maheshraj77/common@0.1.0': {}
+
+  '@maheshraj77/errors@0.1.0': {}
+
+  '@maheshraj77/types@0.1.0': {}
+
+  '@maheshraj77/validation@0.1.0':
+    dependencies:
+      zod: 4.6.7
+
   '@next/env@16.5.2': {}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
@@ -1784,22 +1800,6 @@ snapshots:
     optional: true
 
   '@rolldown/pluginutils@1.1.2': {}
-
-  '@siddhacare/api-contracts@0.1.0':
-    dependencies:
-      '@siddhacare/types': 0.1.0
-      '@siddhacare/validation': 0.1.0
-      zod: 4.6.7
-
-  '@siddhacare/common@0.1.0': {}
-
-  '@siddhacare/errors@0.1.0': {}
-
-  '@siddhacare/types@0.1.0': {}
-
-  '@siddhacare/validation@0.1.0':
-    dependencies:
-      zod: 4.6.7
 
   '@supabase/auth-js@2.120.1':
     dependencies:

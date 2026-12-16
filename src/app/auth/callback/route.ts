@@ -1,4 +1,4 @@
-import { sanitizeRedirectPath } from "@siddhacare/common";
+import { sanitizeRedirectPath } from "@maheshraj77/common";
 import { NextResponse } from "next/server";
 import { createSupabaseServerClient } from "../../../lib/supabase/server";
 

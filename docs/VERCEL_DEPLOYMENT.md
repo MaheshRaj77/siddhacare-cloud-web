@@ -12,10 +12,10 @@
 
 ## 2. Private Package Registry Authentication (`NPM_TOKEN`)
 
-`siddhacare-cloud-web` consumes `@siddhacare/*` packages from GitHub Packages via `.npmrc`:
+`siddhacare-cloud-web` consumes `@maheshraj77/*` packages from GitHub Packages via `.npmrc`:
 
 ```ini
-@siddhacare:registry=https://npm.pkg.github.com
+@maheshraj77:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${NPM_TOKEN}
 ```
 
